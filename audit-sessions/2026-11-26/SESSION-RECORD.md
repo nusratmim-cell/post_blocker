@@ -75,6 +75,12 @@ From the 16 curated findings in `proto/blocker-report.html` — still open, e.g.
 
 ---
 
+## Published / shared (added 2026-11-29)
+- **GitHub:** https://github.com/nusratmim-cell/post_blocker (branch `main`). Pushed via `gh` auth as `nusratmim-cell`. The whole project is committed **except** the transcript (token-laden, `.gitignore`d) and `.claude/`.
+- **Vercel:** repo is connected to Vercel. Root had no `index.html` at first → "nothing shown"; fixed by adding `/index.html` (landing) and `/proto/index.html` (redirect to the tickets page), so it serves whether Vercel's Root Directory is the repo root or `proto/`. If a deploy ever shows blank: Vercel → Settings → Framework Preset = **Other**, empty Build Command / Output Directory.
+- **All-tickets page:** `proto/audit-tickets.html` — one page, all 8 tickets (title · screenshot · description), built by `clickup-scripts/build_tickets_html.py` which pulls live markdown from ClickUp and uses local evidence images.
+- **Landing:** `index.html` links to the tickets page, blocker report, and routine analysis.
+
 ## Files in this folder
 - `SESSION-RECORD.md` — this file.
 - `transcript/full-conversation.jsonl` — complete raw session conversation (~30 MB). **Contains API tokens — sensitive.**
